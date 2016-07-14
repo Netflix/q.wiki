@@ -1,5 +1,3 @@
-See the blog on how to use the tool: http://techblog.netflix.com/2016/07/global-languages-support-at-netflix.html
-
 ### Local Properties
 
 Modify your local properties file with Elasticsearch specific properties, these will be used by our app to talk to Elasticsearch "/tmp/config-local.properties":
